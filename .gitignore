@@ -1,0 +1,9 @@
+# Device-specific browser/UIA harnesses and generated captures
+/tests/*
+!/tests/core.test.mjs
+/node_modules/
+/dist/
+*.mp3
+*.wav
+.env
+.env.*
