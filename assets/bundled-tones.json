@@ -1,0 +1,62 @@
+[
+  {
+    "id": "builtin-goose",
+    "name": "鹅叫",
+    "size": 8866,
+    "sha256": "b7965d28cf95933814da812c0912eeb8a6bf8c3434d2fb27319d607c7054500f"
+  },
+  {
+    "id": "builtin-skype",
+    "name": "skype",
+    "size": 61694,
+    "sha256": "79ea0aaf1a5850825e308af87d211d92830f842ea21376832cd4b2fc8921e201"
+  },
+  {
+    "id": "builtin-announcement",
+    "name": "公告",
+    "size": 16390,
+    "sha256": "12708b714b13b85679ca244d888583403143a8dc5109e58b44980acfe1cf63e5"
+  },
+  {
+    "id": "builtin-ding",
+    "name": "叮叮",
+    "size": 46799,
+    "sha256": "e67a10d62c82d081af34c4781a559120ec0415d5ca624c86581ad9f9d13fe262"
+  },
+  {
+    "id": "builtin-wow",
+    "name": "哇",
+    "size": 28977,
+    "sha256": "758aee1e3b5f90ddcd28048ee4af6fef72c64b9a068c629f4e6c100120fcefd6"
+  },
+  {
+    "id": "builtin-mambo",
+    "name": "曼波",
+    "size": 10284,
+    "sha256": "6da24b3b864b4fc61ea57bab7dbe6cf22b986df979dbf1d8a0370f7e72c708cb"
+  },
+  {
+    "id": "builtin-pikachu",
+    "name": "皮卡丘",
+    "size": 32768,
+    "sha256": "6c97a4c2e7d3464d1d2e2fb7d395587340553fe92aa21605bc298ce8170906df"
+  },
+  {
+    "id": "builtin-apple",
+    "name": "苹果",
+    "size": 26397,
+    "sha256": "c9ab9dd60c7fcde516a04a563de812b10c23d7e3345db549f6cc8ae248c46e72"
+  },
+  {
+    "id": "builtin-warning",
+    "name": "警告",
+    "size": 9122,
+    "sha256": "a68ddf8645e2f46ceddf6ff19ca722d14742328d82f03ef8d96a472638544d6e"
+  },
+  {
+    "id": "builtin-adou",
+    "name": "阿斗",
+    "size": 25560,
+    "sha256": "dd7fc7d1f7f55e1ba3f4ff73d9539fdeb7cfbf4ea5c2daf8c49bd14474126981"
+  }
+]
